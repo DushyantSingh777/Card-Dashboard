@@ -1,0 +1,17 @@
+{
+  "session_id": "SESSION_20260406_100000_SSD03",
+  "card_count": 3,
+  "card_operator_name": "Priya",
+  "company_name": "Beta-Tech",
+  "cycle_number": 1,
+  "date_of_copy_paste": "2026-04-06",
+  "operator_name": "Desai",
+  "ssd_id": "SSD-03",
+  "wall_time_display": "2m 10s",
+  "wall_time_seconds": 130.45,
+  "written_at_utc": "2026-04-06T10:00:00.000000+00:00",
+  "per_card_duration_seconds": { "CARD_001": 130.45, "CARD_002": 95.20, "CARD_003": 110.88 },
+  "per_card_speed_mbps": { "CARD_001": 40.20, "CARD_002": 56.80, "CARD_003": 47.30 },
+  "per_card_status": { "CARD_001": "success", "CARD_002": "success", "CARD_003": "success" },
+  "per_card_note": { "CARD_001": "Success", "CARD_002": "Success", "CARD_003": "Success" }
+}

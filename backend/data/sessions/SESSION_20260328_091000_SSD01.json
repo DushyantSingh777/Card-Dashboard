@@ -1,0 +1,17 @@
+{
+  "session_id": "SESSION_20260328_091000_SSD01",
+  "card_count": 3,
+  "card_operator_name": "Ravi",
+  "company_name": "Alpha-Corp",
+  "cycle_number": 1,
+  "date_of_copy_paste": "2026-03-28",
+  "operator_name": "Patil",
+  "ssd_id": "SSD-01",
+  "wall_time_display": "2m 30s",
+  "wall_time_seconds": 150.44,
+  "written_at_utc": "2026-03-28T09:10:00.000000+00:00",
+  "per_card_duration_seconds": { "CARD_001": 150.44, "CARD_002": 102.11, "CARD_003": 88.50 },
+  "per_card_speed_mbps": { "CARD_001": 55.30, "CARD_002": 42.10, "CARD_003": 61.80 },
+  "per_card_status": { "CARD_001": "success", "CARD_002": "success", "CARD_003": "success" },
+  "per_card_note": { "CARD_001": "Success", "CARD_002": "Success", "CARD_003": "Success" }
+}

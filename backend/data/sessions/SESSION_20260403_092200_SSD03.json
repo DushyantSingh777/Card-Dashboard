@@ -1,0 +1,17 @@
+{
+  "session_id": "SESSION_20260403_092200_SSD03",
+  "card_count": 2,
+  "card_operator_name": "Yash",
+  "company_name": "Gamma-Ind",
+  "cycle_number": 1,
+  "date_of_copy_paste": "2026-04-03",
+  "operator_name": "Hajare",
+  "ssd_id": "SSD-03",
+  "wall_time_display": "1m 40s",
+  "wall_time_seconds": 100.20,
+  "written_at_utc": "2026-04-03T09:22:00.000000+00:00",
+  "per_card_duration_seconds": { "CARD_001": 100.20, "CARD_002": 78.45 },
+  "per_card_speed_mbps": { "CARD_001": 58.90, "CARD_002": 62.35 },
+  "per_card_status": { "CARD_001": "success", "CARD_002": "success" },
+  "per_card_note": { "CARD_001": "Success", "CARD_002": "Success" }
+}

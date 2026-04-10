@@ -1,0 +1,17 @@
+{
+  "session_id": "SESSION_20260331_160000_SSD01",
+  "card_count": 5,
+  "card_operator_name": "Amit",
+  "company_name": "Alpha-Corp",
+  "cycle_number": 1,
+  "date_of_copy_paste": "2026-03-31",
+  "operator_name": "Kumar",
+  "ssd_id": "SSD-01",
+  "wall_time_display": "4m 10s",
+  "wall_time_seconds": 250.33,
+  "written_at_utc": "2026-03-31T16:00:00.000000+00:00",
+  "per_card_duration_seconds": { "CARD_001": 250.33, "CARD_002": 180.20, "CARD_003": 95.44, "CARD_004": 120.88, "CARD_005": 0 },
+  "per_card_speed_mbps": { "CARD_001": 85.20, "CARD_002": 52.30, "CARD_003": 38.75, "CARD_004": 67.10, "CARD_005": 0 },
+  "per_card_status": { "CARD_001": "success", "CARD_002": "success", "CARD_003": "success", "CARD_004": "success", "CARD_005": "failed" },
+  "per_card_note": { "CARD_001": "Success", "CARD_002": "Success", "CARD_003": "Success", "CARD_004": "Success", "CARD_005": "Card not detected" }
+}

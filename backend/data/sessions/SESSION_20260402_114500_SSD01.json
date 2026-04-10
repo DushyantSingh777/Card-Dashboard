@@ -1,0 +1,17 @@
+{
+  "session_id": "SESSION_20260402_114500_SSD01",
+  "card_count": 3,
+  "card_operator_name": "Rahul",
+  "company_name": "Beta-Tech",
+  "cycle_number": 3,
+  "date_of_copy_paste": "2026-04-02",
+  "operator_name": "Sharma",
+  "ssd_id": "SSD-01",
+  "wall_time_display": "2m 00s",
+  "wall_time_seconds": 120.80,
+  "written_at_utc": "2026-04-02T11:45:00.000000+00:00",
+  "per_card_duration_seconds": { "CARD_001": 120.80, "CARD_002": 99.10, "CARD_003": 85.66 },
+  "per_card_speed_mbps": { "CARD_001": 46.30, "CARD_002": 31.20, "CARD_003": 55.80 },
+  "per_card_status": { "CARD_001": "success", "CARD_002": "success", "CARD_003": "success" },
+  "per_card_note": { "CARD_001": "Success", "CARD_002": "Success", "CARD_003": "Success" }
+}
